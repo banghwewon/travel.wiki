@@ -9,3 +9,5 @@
 [제주도](https://github.com/banghwewon/travel/wiki/%EC%A0%9C%EC%A3%BC%EB%8F%84)
 
 **거제도**  - 경상남도 거제시에 속하는 섬으로 우리나라에서 제주도 다음으로 큰 섬이다.
+
+[제주도](https://github.com/banghwewon/travel/wiki/%EA%B1%B0%EC%A0%9C%EB%8F%84)
